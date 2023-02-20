@@ -36,7 +36,7 @@ https://ovenapp.io/view/rST2iOVmsBNlxXRjd9OijyFtdFGzRbuL/Y1Yae
 - 등록된 카페 밑에는 해당 카페에 대한 후기 버튼, 카페 예약 버튼이 각각 존재한다.
 - 또한 메인 페이지 위에는 사람 모양의 아이콘을 클릭하여 마이페이지로 이동할 수 있도록 한다.
 
-![p_4](https://user-images.githubusercontent.com/112597600/220127057-f4c3e056-55cd-477a-ae31-1023faaf379d.png)
+![p_4_2](https://user-images.githubusercontent.com/112597600/220134165-370fce9f-35b0-4c99-b327-6aa4370fb62d.png)
 
 ### 5. 마이 페이지
 - 마이페이지 에서는 "회원 탈퇴" 버튼으로 회원을 언제든지 탈퇴 할 수 있다. (탈퇴 한 회원은 3일간 가입 불가)
@@ -44,7 +44,7 @@ https://ovenapp.io/view/rST2iOVmsBNlxXRjd9OijyFtdFGzRbuL/Y1Yae
 - 현재 주문한 내용을 윗줄에서 확인할 수 있고 "예약 취소" 버튼을 클릭하여 결제 및 주문을 취소 할 수 있다. (30분전에 취소 불가)
 - 지난 구매 내역으로 과거 주문 내역을 확인 할 수 있다.
 
-![p5](https://user-images.githubusercontent.com/112597600/220127383-04608daf-0d08-40df-9933-1a1a2ca20e28.png)
+![p5_2](https://user-images.githubusercontent.com/112597600/220134364-cf82b536-435a-4536-a544-eb3ed2d6a2dd.png)
 
 ### 6. 이용 후기 게시판
 - 메인 페이지 -> 해당 카페 선택 -> Caffee 후기 버튼 클릭
@@ -86,4 +86,4 @@ https://ovenapp.io/view/rST2iOVmsBNlxXRjd9OijyFtdFGzRbuL/Y1Yae
    - 해당 페이지에서는 자리 변경을 통하여 자리를 변경할 수 있다.
    - 예약 / 주문 취소를 통하여 모두 취소 처리 할 수 있다. ( 단, 30 분전에는 취소가 되지 않도록 한다.)
 
-![p8](https://user-images.githubusercontent.com/112597600/220130776-a6de8f90-ee6b-42d7-bd46-8569d814848d.png)
+![p8_2](https://user-images.githubusercontent.com/112597600/220134541-76d2f10f-96e0-4764-87d0-86f788ed97ae.png)
