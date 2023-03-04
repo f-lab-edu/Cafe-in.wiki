@@ -1,4 +1,4 @@
 
 
 
-POST /user
+POST /users
