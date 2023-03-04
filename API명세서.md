@@ -14,7 +14,7 @@
 ```json
  HTTP/1.1 200 OK
 ```
-2. Fail : 존재하지 않는 이메일입니다.<br>
+<span style="color:red">2. Fail : 존재하지 않는 이메일입니다.</span>
 - response<br>
 ```json
 HTTP/1.1 404 Not Found
@@ -30,7 +30,7 @@ Content-Length: 95
 Content-Type: application/json
 Content-Length: 98
 
-{""timestamp"":""2022-01-20T01:36:15.497541"",""status"":400,""errorMessage"":""Your password is invalid.""}"
+{"timestamp":"2022-01-20T01:36:15.497541","status":400,"errorMessage":"Your password is invalid."}
 ```
 ### 회원 가입
 1. success<br>
