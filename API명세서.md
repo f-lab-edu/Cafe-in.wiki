@@ -13,8 +13,8 @@
 - response<br>
 ```json
  HTTP/1.1 200 OK
-```
-<span style="color:red">2. Fail : 존재하지 않는 이메일입니다.</span>
+``` 
+2. Fail : 존재하지 않는 이메일입니다.<br>
 - response<br>
 ```json
 HTTP/1.1 404 Not Found
