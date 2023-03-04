@@ -432,7 +432,7 @@ Host: localhost:8080
 - response<br>
 ```json
 HTTP/1.1 204 No Content
-``
+```
 2. Fail :존재하지 않는 리뷰입니다.<br>
 - response<br>
 ```json
