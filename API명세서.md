@@ -72,7 +72,7 @@ Content-Length: 99
 GET /users/forgot HTTP/1.1Content-Type: application/json
 Content-Length: 49
 Host: localhost:8080
-{ "e-mail" : "user1" , " nickName" : " 카페조아" }
+{ "email" : "user1" , " nickName" : " 카페조아" }
 ```
 - response<br>
 ```json
@@ -87,7 +87,7 @@ Content-Type: application/json
 Content-Length: 49
 Host: localhost:8080
 
-{"pwd": "1234"}
+{"password": "1234"}
 ```
 - response<br>
 ```json
@@ -106,7 +106,10 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 500
 
-{"point": "2000","date" : "2023.02.18" ,"cafe-name":"스타리버그스","order" : "아메리카노" , "cnt" : "2" , "money": " 20000" ,"table" :  "No.15" , "time":"12:00 -12:30"}
+{"point": "2000",
+"list":[{
+ "date" : "2023.02.18","cafeName":"스타리버그스","drink" : "아메리카노" , "count" : 2 , "money": 20000 ,"table" :  "No.15" , "time":"12:00"},{"date":"2023.02.01","cafeName":"할리스" ,"drink":"카페라떼","count":3,"money":30000,"table":"No.12","time":"14:00}
+]}
 ```
 ### 회원 탈퇴
 1. success<br>
@@ -178,7 +181,7 @@ Content-Type: application/json
 Content-Length: 43
 Host: localhost:8080
 
-{"cafeId":2,"title":"카페 2","address":"종로구","tell":"02-1123-3215"}
+{"cafeId":2,"title":"카페 2","address":"종로구","tel":"02-1123-3215"}
 ```
 - response<br>
 ```json
@@ -200,7 +203,7 @@ PUT /cafes/{cafeId} HTTP/1.1
 Content-Type: application/json 
 Content-Length: 43 
 Host: localhost:8080 
-{"cafeId:"1","title":"카페 2","address":"종로구","tell":"02-1123-3215"}
+{"cafeId:"1","title":"카페 2","address":"종로구","tel":"02-1123-3215"}
 ```
 - response<br>
 ```json
@@ -306,7 +309,7 @@ POST  /cafes/{index}/reservations/menu/payment   HTTP/1.1
 Content-Type: application/json
 Content-Length: 63
 Host: localhost:8080
-{ "cardNo:"1234567" ,"cvc":"525",amount:10000,"vat": null}
+{ "cardNo:"1234567" ,"cvc":"525",amount:10000,"vat": null}//
 ```
 - response<br>
 ```json
@@ -325,7 +328,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 351
 
-{"orderNo":002,"date" : "2023.02.18" ,"cafe-name":"스타리버그스","order" : "아메리카노" , "cnt" : "2" , "money": " 20000" ,"table" :  "No.15" , "time":"12:00 -12:30"}
+{"orderNo":002,"date" : "2023.02.18" ,"cafeName":"스타리버그스","drink" : "아메리카노" , "count" : "2" , "money": " 20000" ,"table" :  "No.15" , "time":"12:00"}
 ```
 ### 예약 취소
 1. success<br>
@@ -402,7 +405,7 @@ HTTP/1.1 201 Created
 1. success<br>
 - request<br>
 ```css
-PUT /study_cafes/{index}/reviews/{reviewsId} HTTP/1.1
+PUT /cafes/{index}/reviews/{reviewsId} HTTP/1.1
 Content-Type: application/json
 Content-Length: 38
 Host: localhost:8080
