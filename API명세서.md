@@ -181,7 +181,7 @@ Content-Type: application/json
 Content-Length: 43
 Host: localhost:8080
 
-{"cafeId":2,"title":"카페 2","address":"종로구","tel":"02-1123-3215"}
+{"title":"카페 2","address":"종로구","tel":"02-1123-3215"}
 ```
 - response<br>
 ```json
