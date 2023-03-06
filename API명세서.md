@@ -309,7 +309,7 @@ POST  /cafes/{index}/reservations/menu/payment   HTTP/1.1
 Content-Type: application/json
 Content-Length: 63
 Host: localhost:8080
-{ "cardNo:"1234567" ,"cvc":"525",amount:10000,"vat": null}//
+{ "amount":"20000"}
 ```
 - response<br>
 ```json
@@ -395,7 +395,7 @@ Content-Type: application/json
 Content-Length: 38
 Host: localhost:8080
 
-{"description":"설명 1","like":1}
+{"description":"설명 1"}
 ```
 - response<br>
 ```json
@@ -410,7 +410,7 @@ Content-Type: application/json
 Content-Length: 38
 Host: localhost:8080
 
-{"description":"설명 1","like":0}
+{"description":"설명 1"}
 ```
 - response<br>
 ```json
