@@ -246,7 +246,7 @@ Content-Type: application/json
 Content-Length: 63
 Host: localhost:8080
 
-{"useTime":"2023-02-28 12:00","table":"A-1"}
+{"Time":"12:00","table":"A-1"}
 ```
 - response<br>
 ```json
