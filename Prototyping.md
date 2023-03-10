@@ -3,13 +3,13 @@ https://ovenapp.io/view/rST2iOVmsBNlxXRjd9OijyFtdFGzRbuL/Y1Yae
 
 # 기능 정의
 
-### 1. 로그인 페이지
+### 1. 로그인 페이지(유저 이용)
 - Login : 아이디 / 패스워드 로그인
 - Sign up : 회원 가입
 - forgot : 패스워드 분실
 - SSO 로 시작하기
 
-![p1](https://user-images.githubusercontent.com/112597600/220126329-dffefca8-33c1-44b5-becb-99d08adf3270.png)
+![01_로그인_2](https://user-images.githubusercontent.com/112597600/224325065-4a379ba2-2a2b-4b7f-8798-af1dcade6aaf.png)
 
 ### 2. 회원 가입 페이지
 - 로그인 페이지 -> Sign up 버튼 클릭
@@ -18,16 +18,16 @@ https://ovenapp.io/view/rST2iOVmsBNlxXRjd9OijyFtdFGzRbuL/Y1Yae
 - confirm password : 패스워드 검증
 - nickname : 중복 체크
 
-![p2](https://user-images.githubusercontent.com/112597600/220126349-924fd208-068c-44bc-998e-9553d91aa11a.png)
+![03_회원가입3](https://user-images.githubusercontent.com/112597600/224325614-50faf53f-897b-4470-9828-ef20ba10b265.png)
 
 ### 3. 로그인 정보 분실
 - 로그인 페이지 -> forgot 버튼 클릭
 - e-mail 과 nickname 정보 입력 후 send 버튼 클릭
 - 이메일로 비밀번호 변경할 수 있는 URL 보내기
-- 비밀번호 변경 페이지에서 e-mail, password, confirm password, nickname 입력 후 
+- 비밀번호 변경 페이지에서 e-mail, password, confirm password, OTP 입력 후 
   change 버튼을 클릭하여 DB에서 패스워드를 변경할 수 있도록 한다.
 
-![p44](https://user-images.githubusercontent.com/112597600/220126809-e11f8e15-19d4-4b62-b109-12433729a869.png)
+![04_로그인 정보 분실_2](https://user-images.githubusercontent.com/112597600/224326392-729aa86b-202b-4165-8b79-2d9678525460.png)
 
 ### 4. 메인 페이지
 - 메인 페이지는 로그인이 성공적으로 진행되었다면 이동하도록 한다. (로그인 페이지 성공 -> 메인 페이지)
@@ -36,7 +36,7 @@ https://ovenapp.io/view/rST2iOVmsBNlxXRjd9OijyFtdFGzRbuL/Y1Yae
 - 등록된 카페 밑에는 해당 카페에 대한 후기 버튼, 카페 예약 버튼이 각각 존재한다.
 - 또한 메인 페이지 위에는 사람 모양의 아이콘을 클릭하여 마이페이지로 이동할 수 있도록 한다.
 
-![p_4_2](https://user-images.githubusercontent.com/112597600/220134165-370fce9f-35b0-4c99-b327-6aa4370fb62d.png)
+![07_관리자 메인 페이지_2](https://user-images.githubusercontent.com/112597600/224327243-230f9bf6-247d-48d7-9550-dffd5e9d52a6.png)
 
 ### 5. 마이 페이지
 - 마이페이지 에서는 "회원 탈퇴" 버튼으로 회원을 언제든지 탈퇴 할 수 있다. (탈퇴 한 회원은 3일간 가입 불가)
@@ -54,7 +54,7 @@ https://ovenapp.io/view/rST2iOVmsBNlxXRjd9OijyFtdFGzRbuL/Y1Yae
 (필터링에는 1. 최신순대로 2. 추천순 높은대로 3. 조회수 많은 글 순서대로)
 - 카페 이용 후기 게시글을 작성하고 추천 버튼 (엄지 척) 과 같은 표현을 누를 수 있다.
 
-![p6](https://user-images.githubusercontent.com/112597600/220127476-66c47846-48e1-4a96-9968-3686c9b98408.png)
+![10_관리자 이용 후기_2](https://user-images.githubusercontent.com/112597600/224327591-ab8a3ff4-861a-4314-92fb-2d684cd87dfc.png)
 
 ### 7. 메인 페이지 -> 해당 카페 선택 -> Cafe 예약 버튼 클릭
 - 해당 카페와 관련된 사진을 사용자가 확인 할 수 있고, 지도를 통하여 위치를 확인 할 수 있다.
@@ -74,13 +74,16 @@ https://ovenapp.io/view/rST2iOVmsBNlxXRjd9OijyFtdFGzRbuL/Y1Yae
 - 7_3. 수량을 모두 선택하였다면 "주문 완료/결제" 버튼으로 최종 주문을 완료한다.
 - 주문 완료 페이지로 이동한다.
 
+![13_메뉴 주문 1_2](https://user-images.githubusercontent.com/112597600/224328201-8c1f0ee6-996d-4078-94dc-4044080a8a04.png)
+
+
 #### 7_3. 수량 선택 후 "선택" 버튼
 메인 페이지 -> 해당 카페 선택 -> Cafe 예약 -> 시간 / 자리 -> 메뉴 -> 수량
 - 컵을 선택 할 수 있다. ( 매장컵, 개인컵, 일회용 )
 - 수량 선택은 +, - 버튼을 통하여 결정할 수 있고 해당 버튼과 연계하여, 가격이 표시된다.
 - 선택 완료가 되었다면 다른 메뉴를 선택할 가능성이 있어 뒤로 이동한다. (메뉴 선택 페이지로)
 
-![p7_2](https://user-images.githubusercontent.com/112597600/220129976-65a6bc9e-34d8-4c21-b801-b8d106e89c3f.png)
+![15_음료 수량 선택2](https://user-images.githubusercontent.com/112597600/224328410-c724027e-5a03-4d6e-8b86-d5edde61ff01.png)
 
 ### 8. 주문 완료 
    - 현재 주문이 완료 된 내용을 표기하여 준다.
@@ -88,4 +91,9 @@ https://ovenapp.io/view/rST2iOVmsBNlxXRjd9OijyFtdFGzRbuL/Y1Yae
    - 예약 / 주문 취소를 통하여 모두 취소 처리 할 수 있다. ( 단, 30 분전에는 취소가 되지 않도록 한다.)
    (정책 : 자리 예약하고 취소 이력 3번 이상이면 1주일 예약 불가)
 
-![p8_2](https://user-images.githubusercontent.com/112597600/220134541-76d2f10f-96e0-4764-87d0-86f788ed97ae.png)
+![16_주문 완료2](https://user-images.githubusercontent.com/112597600/224328672-0a797dcf-9a8d-427c-b3bb-42631fc7f966.png)
+
+### 9. 관리자 강제 취소 
+
+![17_관리자 강제 취소2](https://user-images.githubusercontent.com/112597600/224328747-3b1c0e0a-d7cd-4fa5-9166-118be519b7c6.png)
+
