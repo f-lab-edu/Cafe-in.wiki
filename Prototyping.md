@@ -112,5 +112,6 @@ https://ovenapp.io/view/rST2iOVmsBNlxXRjd9OijyFtdFGzRbuL/Y1Yae
 - 강성 고객이 있거나, 주문을 취소해야할 경우를 대비하여 존재한다.
 - 8번의 주문번호를 입력하고 주문 번호 검색 버튼을 눌른다.
 - 예약 / 주문 강제 취소 버튼을 이용하여 주문을 취소한다.
+
 ![17_관리자 강제 취소2](https://user-images.githubusercontent.com/112597600/224328747-3b1c0e0a-d7cd-4fa5-9166-118be519b7c6.png)
 
