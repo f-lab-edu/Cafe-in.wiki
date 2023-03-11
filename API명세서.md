@@ -41,7 +41,7 @@ Content-Type: application/json
 Content-Length: 87
 Host: localhost:8080
 
-{"email":"email@email.com","password":"1234","nickName":"카페조아"}
+{"email":"email@email.com","password":"1234","nickname":"카페조아"}
 ```
 - response<br>
 ```json
@@ -72,7 +72,7 @@ Content-Length: 99
 GET /users/forgot HTTP/1.1Content-Type: application/json
 Content-Length: 49
 Host: localhost:8080
-{ "email" : "user1" , " nickName" : " 카페조아" }
+{ "email" : "user1" , " nickname" : " 카페조아" }
 ```
 - response<br>
 ```json
@@ -93,7 +93,7 @@ Host: localhost:8080
 ```json
 HTTP/1.1 200 OK
 ```
-### 회원 정보 수정
+### 마이페이지
 1. success<br>
 - request<br>
 ```css
@@ -107,8 +107,8 @@ Content-Type: application/json
 Content-Length: 500
 
 {"point": "2000",
-"list":[{
- "date" : "2023.02.18","cafeName":"스타리버그스","drink" : "아메리카노" , "count" : 2 , "money": 20000 ,"table" :  "No.15" , "time":"12:00"},{"date":"2023.02.01","cafeName":"할리스" ,"drink":"카페라떼","count":3,"money":30000,"table":"No.12","time":"14:00}
+"list":[
+{"date" : "2023.02.18","title":"스타리버그스","name" : "아메리카노" , "count" : 2 , "money": 20000 ,"table_number" :  "No.15" , "start_time":"12:00","end_time":"13:00"},{"date":"2023.02.01","title":"할리스" ,"name":"카페라떼","count":3,"money":30000,"table_number":"No.12","start_time":"14:00","end_time":"16:00"}
 ]}
 ```
 ### 회원 탈퇴
@@ -139,17 +139,17 @@ Content-Type: application/json
 Content-Length: 256
 
 {"totalCount":3,
-"list":[{
-"cafeId":1,"title":"카페 1","address":"마포구"},
-{"cafeId":2,"title":"카페 2","address":"종로구"},
-{"cafeId":3,"title":"카페 3","address":"일산동구"}
+"list":[
+{"id":1,"title":"할리스","location":"서울특별시 성동구 옥수동 561","thumbnail":"썸네일"},
+{"id":2,"title":"스토리버스","location":"서울특별시 마포구 양화로 72","thumbnail":"썸네일"},
+{"id":3,"title":"카페 3","location":"서울특별시 강서구 가로공원로12길","thumbnail":"썸네일"}
 ]}
 ```
 ### 카페 상세 조회
 1. success<br>
 - request<br>
 ```css
-GET /cafes/{index}/ HTTP/1.1
+GET /cafes/{id}/ HTTP/1.1
 Accept: application/json 
 Host: localhost:8080
 ```
@@ -158,9 +158,9 @@ Host: localhost:8080
 HTTP/1.1 200 OK
 Content-Type: application/json 
 Content-Length: 249 
-{"cafeId":1,"title":"카페 1","address":"마포구","thumbnail":"썸네일","useCount":1000,"table":
+{"id":1,"title":"할리스","location":"서울특별시 성동구 옥수동 561","location_setting":"우리은행 공원 앞" ,"thumbnail":"썸네일","tel":"02-555-3232","latitude":37.5568,"longitude":127.036,"table":
 [
-{"id":1,"number":1,"capacity":1,"currentUse":false},{"id":2,"number":2,"capacity":4,"currentUse":true}
+{"id":1,"table_number":1,"capacity":1,"current_use":"false","start_time":"12:00","end_time":"13:00"},{"id":2,"table_number":2,"capacity":4,"current_use":"true","start_time":"15:00","end_time":"16:00"}
 ]}
 ```
 2. Fail : 존재하지 않는  카페입니다.<br>
@@ -181,7 +181,11 @@ Content-Type: application/json
 Content-Length: 43
 Host: localhost:8080
 
-{"title":"카페 2","address":"종로구","tel":"02-1123-3215"}
+{"title":"스타벅스","location":"서울특별시 종로구 경리단길12","location_setting":"삼성빌딩 1층 " ,"thumbnail":"썸네일","tel":"02-555
+3232","latitude":34.5568,"longitude":123.036,"table":
+[
+{"id":1,"table_number":1,"capacity":1,"current_use":"false","start_time":"12:00","end_time":"13:00"},{"id":2,"table_number":2,"capacity":4,"current_use":"true","start_time":"15:00","end_time":"16:00"}
+]}
 ```
 - response<br>
 ```json
@@ -199,11 +203,11 @@ Content-Length: 104
 1. success<br>
 - request<br>
 ```css
-PUT /cafes/{cafeId} HTTP/1.1 
+PUT /cafes/{index} HTTP/1.1 
 Content-Type: application/json 
 Content-Length: 43 
 Host: localhost:8080 
-{"cafeId:"1","title":"카페 2","address":"종로구","tel":"02-1123-3215"}
+{"id:"1","title":"스타벅스","tel":"02-1123-3215"}
 ```
 - response<br>
 ```json
@@ -221,7 +225,7 @@ Content-Length: 105
 1. success<br>
 - request<br>
 ```css
-DELETE /cafes/{cafeId} HTTP/1.1 
+DELETE /cafes/{index} HTTP/1.1 
 Host: localhost:8080
 ```
 - response<br>
