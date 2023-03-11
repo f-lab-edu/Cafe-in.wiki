@@ -378,7 +378,7 @@ Content-Length: 351
 
 {"totalCount":3,"list":
 [
-{"id":1,"nickName":"유저 1","description":"설명 1","like":1,"createdAt":"2023-02-20T01:36:18.149598"},{"id":2,"nickName":"유저 2","description":"설명 2","score":0,"createdAt":"2023-02-20T01:36:18.14966"},{"id":3,"nickName":"유저 3","description":"설명 3","score"1,"createdAt":"2023-02-20T01:36:18.149685"}
+{"id":1,"nickname":"유저 1","description":"설명 1","like":1,"created_at":"2023-02-20T01:36:18.149598"},{"id":2,"nickname":"유저 2","description":"설명 2","like":0,"created_at":"2023-02-20T01:36:18.14966"},{"id":3,"nickname":"유저 3","description":"설명 3","like":1,"created_at":"2023-02-20T01:36:18.149685"}
 ]}
 ```
 2. Fail :리뷰 (데이터) 가 없습니다.<br>
@@ -399,7 +399,7 @@ Content-Type: application/json
 Content-Length: 38
 Host: localhost:8080
 
-{"description":"설명 1"}
+{ "description":"정말 맛나다","user_id":"2","cafes_id} // 수정 필요 
 ```
 - response<br>
 ```json
