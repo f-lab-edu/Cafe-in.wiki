@@ -464,7 +464,7 @@ Content-Length: 351
 
 {"likeStatus":1,"likeTotalCount": 559 ,"likeStatus":"0","likeTotalCount": 200 }
 ```
-###카페 좋아요 
+### 카페 좋아요 
 1. success<br>
 - request<br>
 ```css
