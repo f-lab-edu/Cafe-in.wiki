@@ -74,7 +74,7 @@ https://ovenapp.io/view/rST2iOVmsBNlxXRjd9OijyFtdFGzRbuL/Y1Yae
 - 카페 자리 마다 뷰를 확인하고 마음에 든다면 테이블을 선택한다. ( 이미 예약 되어 있으면 예약 불가 )
 - 자리를 선택하였다면 "Next" 버튼을 클릭하여 다음으로 이동한다.
 
-![p7](https://user-images.githubusercontent.com/112597600/220131122-daa166d0-b621-4072-b8c1-fa9abb240564.png)
+![12_시간 - 자리 예약3](https://user-images.githubusercontent.com/112597600/224524382-904260d7-c792-4b8a-a7ca-83c78a8bf0d7.png)
 
 #### 7_2. 메뉴 선택
 고객용(왼쪽 페이지) : 
