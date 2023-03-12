@@ -376,7 +376,7 @@ Content-Length: 351
 
 {"totalCount":3,"list":
 [
-{"id":1,"nickName":"유저 1","description":"설명 1","like":1,"createdAt":"2023-02-20T01:36:18.149598"},{"id":2,"nickName":"유저 2","description":"설명 2","like":0,"createdAt":"2023-02-20T01:36:18.14966"},{"id":3,"nickName":"유저 3","description":"설명 3","like":1,"createdAt":"2023-02-20T01:36:18.149685"}
+{"id":1,"nickName":"유저 1","description":"설명 1","createdAt":"2023-02-20T01:36:18.149598"},{"id":2,"nickName":"유저 2","description":"설명 2","createdAt":"2023-02-20T01:36:18.14966"},{"id":3,"nickName":"유저 3","description":"설명 3","createdAt":"2023-02-20T01:36:18.149685"}
 ]}
 ```
 2. Fail :리뷰 (데이터) 가 없습니다.<br>
@@ -397,7 +397,7 @@ Content-Type: application/json
 Content-Length: 38
 Host: localhost:8080
 
-{ "description":"정말 맛나다","user_id":"2"} // 수정 필요 
+{ "description":"정말 맛나다","sessionId":"세션id"} 
 ```
 - response<br>
 ```json
@@ -412,7 +412,7 @@ Content-Type: application/json
 Content-Length: 38
 Host: localhost:8080
 
-{"description":"설명 1"}
+{"description":"정말 맛나다","sessionId":"세션id"}
 ```
 - response<br>
 ```json
@@ -447,9 +447,38 @@ Content-Length: 96
 
 {"timestamp":"2023-02-20T01:36:18.115967","status":404,"errorMessage":"Select not found review"}
 ```
-### 좋아요
+### 카페 좋아요 조회
+1. success<br>
+- request<br>
+```css
+GET /cafes/{index}/reviews?page=1  HTTP/1.1
+Host: localhost:8080
+```
+- response<br>
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 351
 
 
+{"likeStatus":1,"likeTotalCount": 559 ,"likeStatus":"0","likeTotalCount": 200 }
+```
+###카페 좋아요 
+1. success<br>
+- request<br>
+```css
+GET /cafes/{index}/reviews?page=1  HTTP/1.1
+Host: localhost:8080
+```
+- response<br>
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 351
+
+
+{"sessionId":"세션 id","likeStatus":"0","createdAt":"2023-02-11"}
+```
 
 
 
