@@ -41,7 +41,7 @@ Content-Type: application/json
 Content-Length: 87
 Host: localhost:8080
 
-{"email":"email@email.com","password":"1234","nickname":"카페조아"}
+{"email":"email@email.com","password":"1234","nickName":"카페조아"}
 ```
 - response<br>
 ```json
@@ -72,7 +72,7 @@ Content-Length: 99
 GET /users/forgot HTTP/1.1Content-Type: application/json
 Content-Length: 49
 Host: localhost:8080
-{ "email" : "user1" , " nickname" : " 카페조아" }
+{ "email" : "user1" , " nickName" : " 카페조아" }
 ```
 - response<br>
 ```json
@@ -108,7 +108,7 @@ Content-Length: 500
 
 {"point": "2000",
 "list":[
-{"date" : "2023.02.18","title":"스타리버그스","name" : "아메리카노" , "count" : 2 , "money": 20000 ,"table_number" :  "No.15" , "start_time":"12:00","end_time":"13:00"},{"date":"2023.02.01","title":"할리스" ,"name":"카페라떼","count":3,"money":30000,"table_number":"No.12","start_time":"14:00","end_time":"16:00"}
+{"date" : "2023.02.18","title":"스타리버그스","name" : "아메리카노" , "count" : 2 , "money": 20000 ,"tableNumber" :  "No.15" , "startTime":"12:00","endTime":"13:00"},{"date":"2023.02.01","title":"할리스" ,"name":"카페라떼","count":3,"money":30000,"tableNumber":"No.12","startTime":"14:00","endTime":"16:00"}
 ]}
 ```
 ### 회원 탈퇴
@@ -158,9 +158,9 @@ Host: localhost:8080
 HTTP/1.1 200 OK
 Content-Type: application/json 
 Content-Length: 249 
-{"id":1,"title":"할리스","location":"서울특별시 성동구 옥수동 561","location_setting":"우리은행 공원 앞" ,"thumbnail":"썸네일","tel":"02-555-3232","latitude":37.5568,"longitude":127.036,"table":
+{"id":1,"title":"할리스","location":"서울특별시 성동구 옥수동 561","locationSetting":"우리은행 공원 앞" ,"thumbnail":"썸네일","tel":"02-555-3232","latitude":37.5568,"longitude":127.036,"table":
 [
-{"id":1,"table_number":1,"capacity":1,"current_use":"false","start_time":"12:00","end_time":"13:00"},{"id":2,"table_number":2,"capacity":4,"current_use":"true","start_time":"15:00","end_time":"16:00"}
+{"id":1,"tableNumber":1,"capacity":1,"currentUse":"false"},{"id":2,"tableNumber":2,"capacity":4,"currentUse":"true"}
 ]}
 ```
 2. Fail : 존재하지 않는  카페입니다.<br>
@@ -181,11 +181,8 @@ Content-Type: application/json
 Content-Length: 43
 Host: localhost:8080
 
-{"title":"스타벅스","location":"서울특별시 종로구 경리단길12","location_setting":"삼성빌딩 1층 " ,"thumbnail":"썸네일","tel":"02-555
-3232","latitude":34.5568,"longitude":123.036,"table":
-[
-{"id":1,"table_number":1,"capacity":1,"current_use":"false","start_time":"12:00","end_time":"13:00"},{"id":2,"table_number":2,"capacity":4,"current_use":"true","start_time":"15:00","end_time":"16:00"}
-]}
+{"title":"스타벅스","location":"서울특별시 종로구 경리단길12","locationSetting":"삼성빌딩 1층 " ,"thumbnail":"썸네일","tel":"02-555
+3232","latitude":34.5568,"longitude":123.036}
 ```
 - response<br>
 ```json
@@ -207,7 +204,8 @@ PUT /cafes/{index} HTTP/1.1
 Content-Type: application/json 
 Content-Length: 43 
 Host: localhost:8080 
-{"id:"1","title":"스타벅스","tel":"02-1123-3215"}
+{"id":1,"title":"스타벅스","location":"서울특별시 종로구 경리단길12","locationSetting":"삼성빌딩 1층 " ,"thumbnail":"썸네일","tel":"02-555
+3232","latitude":34.5568,"longitude":123.036}
 ```
 - response<br>
 ```json
@@ -250,7 +248,7 @@ Content-Type: application/json
 Content-Length: 63
 Host: localhost:8080
 
-{"Time":"12:00","table":"A-1"}
+{"startTime":"12:00","endTime":"13:00","tableNumber":"A-1"}
 ```
 - response<br>
 ```json
@@ -290,7 +288,7 @@ Content-Type: application/json
 Content-Length: 63
 Host: localhost:8080
 
-{"drink":"운명의 아이스 아메리카노 ","cut":"2"}
+{"name":"운명의 아이스 아메리카노 ","count":2,"cup":0,"size":0}
 ```
 - response<br>
 ```json
@@ -332,7 +330,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 351
 
-{"orderNo":002,"date" : "2023.02.18" ,"cafeName":"스타리버그스","drink" : "아메리카노" , "count" : "2" , "money": " 20000" ,"table" :  "No.15" , "time":"12:00"}
+{"id":2,"createdAt" : "2023.02.18" ,"cafeName":"스타리버그스","name" : "아메리카노" , "count" : "2" , "money": " 20000" ,"tableNumber" :  "No.15" , "startTime":"12:00","endTime":"13:00"}
 ```
 ### 예약 취소
 1. success<br>
@@ -378,7 +376,7 @@ Content-Length: 351
 
 {"totalCount":3,"list":
 [
-{"id":1,"nickname":"유저 1","description":"설명 1","like":1,"created_at":"2023-02-20T01:36:18.149598"},{"id":2,"nickname":"유저 2","description":"설명 2","like":0,"created_at":"2023-02-20T01:36:18.14966"},{"id":3,"nickname":"유저 3","description":"설명 3","like":1,"created_at":"2023-02-20T01:36:18.149685"}
+{"id":1,"nickName":"유저 1","description":"설명 1","like":1,"createdAt":"2023-02-20T01:36:18.149598"},{"id":2,"nickName":"유저 2","description":"설명 2","like":0,"createdAt":"2023-02-20T01:36:18.14966"},{"id":3,"nickName":"유저 3","description":"설명 3","like":1,"createdAt":"2023-02-20T01:36:18.149685"}
 ]}
 ```
 2. Fail :리뷰 (데이터) 가 없습니다.<br>
@@ -399,7 +397,7 @@ Content-Type: application/json
 Content-Length: 38
 Host: localhost:8080
 
-{ "description":"정말 맛나다","user_id":"2","cafes_id} // 수정 필요 
+{ "description":"정말 맛나다","user_id":"2"} // 수정 필요 
 ```
 - response<br>
 ```json
@@ -449,6 +447,7 @@ Content-Length: 96
 
 {"timestamp":"2023-02-20T01:36:18.115967","status":404,"errorMessage":"Select not found review"}
 ```
+### 좋아요
 
 
 
