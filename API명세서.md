@@ -108,7 +108,7 @@ Content-Length: 500
 
 {"point": "2000",
 "list":[
-{"date" : "2023.02.18","title":"스타리버그스","name" : "아메리카노" , "count" : 2 , "money": 20000 ,"tableNumber" :  "No.15" , "startTime":"12:00","endTime":"13:00"},{"date":"2023.02.01","title":"할리스" ,"name":"카페라떼","count":3,"money":30000,"tableNumber":"No.12","startTime":"14:00","endTime":"16:00"}
+{"createAt" : "2023-02-20T01:36:18.149598","title":"스타리버그스","name" : "아메리카노" , "count" : 2 , "money": 20000 ,"tableNumber" :  "No.15" , "startTime":"12:00","endTime":"13:00"},{"createAt" : "2023-02-20T01:36:18.149598","title":"할리스" ,"name":"카페라떼","count":3,"money":30000,"tableNumber":"No.12","startTime":"14:00","endTime":"16:00"}
 ]}
 ```
 ### 회원 탈퇴
@@ -310,6 +310,7 @@ Content-Length: 101
 POST  /cafes/{index}/reservations/menu/payment   HTTP/1.1
 Content-Type: application/json
 Content-Length: 63
+nonce {nonce}
 Host: localhost:8080
 { "amount":"20000"}
 ```
@@ -330,7 +331,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 Content-Length: 351
 
-{"id":2,"createdAt" : "2023.02.18" ,"cafeName":"스타리버그스","name" : "아메리카노" , "count" : "2" , "money": " 20000" ,"tableNumber" :  "No.15" , "startTime":"12:00","endTime":"13:00"}
+{"id":2,"createdAt" : "2023-02-20T01:36:18.149598" ,"cafeName":"스타리버그스","name" : "아메리카노" , "count" : "2" , "money": " 20000" ,"tableNumber" :  "No.15" , "startTime":"12:00","endTime":"13:00"}
 ```
 ### 예약 취소
 1. success<br>
@@ -376,7 +377,7 @@ Content-Length: 351
 
 {"totalCount":3,"list":
 [
-{"id":1,"nickName":"유저 1","description":"설명 1","createdAt":"2023-02-20T01:36:18.149598"},{"id":2,"nickName":"유저 2","description":"설명 2","createdAt":"2023-02-20T01:36:18.14966"},{"id":3,"nickName":"유저 3","description":"설명 3","createdAt":"2023-02-20T01:36:18.149685"}
+{"id":1,"nickName":"유저 1","description":"설명 1","createdAt":"2023-02-20T01:36:18.149598" ,"likeStatus": 0},{"id":2,"nickName":"유저 2","description":"설명 2","createdAt":"2023-02-20T01:36:18.14966","likeStatus": 1},{"id":3,"nickName":"유저 3","description":"설명 3","createdAt":"2023-02-20T01:36:18.149685","likeStatus": 0}
 ]}
 ```
 2. Fail :리뷰 (데이터) 가 없습니다.<br>
@@ -397,7 +398,7 @@ Content-Type: application/json
 Content-Length: 38
 Host: localhost:8080
 
-{ "description":"정말 맛나다","sessionId":"세션id"} 
+{ "description":"정말 맛나다"} 
 ```
 - response<br>
 ```json
@@ -412,7 +413,7 @@ Content-Type: application/json
 Content-Length: 38
 Host: localhost:8080
 
-{"description":"정말 맛나다","sessionId":"세션id"}
+{"description":"정말 맛나다"}
 ```
 - response<br>
 ```json
@@ -477,7 +478,7 @@ Content-Type: application/json
 Content-Length: 351
 
 
-{"sessionId":"세션 id","likeStatus":"0","createdAt":"2023-02-11"}
+{"likeStatus":"0","createdAt":"2023-02-20T01:36:18.14966"}
 ```
 
 
